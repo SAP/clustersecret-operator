@@ -1,3 +1,8 @@
+/*
+SPDX-FileCopyrightText: 2026 SAP SE or an SAP affiliate company and clustersecret-operator contributors
+SPDX-License-Identifier: Apache-2.0
+*/
+
 // Code generated. DO NOT EDIT.
 
 package {{ .package }}
@@ -6,8 +11,8 @@ import (
 	"testing"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 	"k8s.io/apimachinery/pkg/types"
+	"github.com/sap/clustersecret-operator/test/framework"
 	watchtools "k8s.io/client-go/tools/watch"
-	"github.tools.sap/cs-devops/kubernetes-testing/framework"
 	{{- $imports := list }}
     {{- range .groupVersions }}
     {{- $alias := printf "_%s" .name }}
